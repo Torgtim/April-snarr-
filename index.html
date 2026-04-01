@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>April snarr!</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0a0f0f;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif;
+            padding: 1rem;
+        }
+
+        /* Minimal boks - bare det essensielle */
+        .minimal-box {
+            max-width: 1000px;
+            width: 100%;
+            background: #111;
+            border-radius: 0;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+            overflow: hidden;
+        }
+
+        /* Stor "April snarr!" tekst - ren og fet */
+        .stor-tekst {
+            text-align: center;
+            padding: 1.2rem 0.75rem;
+            background: #000000;
+            color: #ff3b1f;
+            font-size: clamp(2.5rem, 10vw, 5.5rem);
+            font-weight: 900;
+            letter-spacing: -0.02em;
+            text-transform: uppercase;
+            font-family: inherit;
+            border-bottom: 2px solid #ff3b1f;
+        }
+
+        /* Video-wrapper - helt ren */
+        .video-wrapper {
+            background: #000;
+            line-height: 0;
+        }
+
+        video {
+            display: block;
+            width: 100%;
+            height: auto;
+            background: #000;
+        }
+
+        /* Ingen ekstra dekorasjoner, ingen footer, minimalt */
+        @media (max-width: 600px) {
+            body {
+                padding: 0.5rem;
+            }
+            .stor-tekst {
+                padding: 0.8rem 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="minimal-box">
+        <!-- Stor: April snarr! -->
+        <div class="stor-tekst">April snarr!</div>
+        
+        <!-- Video med autoplay, loop, muted (nødvendig for autoplay i moderne nettlesere) -->
+        <div class="video-wrapper">
+            <video 
+                autoplay
+                loop
+                muted
+                playsinline
+                preload="auto"
+                src="https://dn721809.ca.archive.org/0/items/youtube-xvFZjo5PgG0/xvFZjo5PgG0.webm"
+            >
+                <!-- Fallback hvis video ikke støttes -->
+                Din nettleser støtter ikke HTML5-video.
+            </video>
+        </div>
+    </div>
+</body>
+</html>
